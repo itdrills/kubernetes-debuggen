@@ -1,5 +1,7 @@
 # Debugging Kubernetes
 
+> **Now a free, live-tested course:** this handbook has been rebuilt as *Debugging Kubernetes hands-on* – every fault reproduced and fixed on real RKE2 and Talos clusters, in English and German: https://itdrills.com/books/kubernetes-debuggen
+
 Companion repo for the hands-on handbook **Debugging Kubernetes** (German: *Kubernetes debuggen*) by Thomas Zachmann.
 
 Two lab clusters, one with **RKE2** and one with **Talos Linux**, are broken on purpose. For each failure the book shows the symptom, the investigation with `kubectl`, k9s, `crictl` and `talosctl`, the cause and the fix. Topics include pending pods, image pulls, CrashLoopBackOff and OOMKilled, Services, DNS and NetworkPolicies, Ingress and TLS, storage, RBAC and Pod Security, failures caused by Kyverno and Falco, nodes, etcd, certificates, webhooks, rollouts, HPA and Helm.
